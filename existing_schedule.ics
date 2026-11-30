@@ -3,182 +3,6 @@ VERSION:2.0
 PRODID:-//Voiceke Schedule//Calendar 1.0//JA
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-SUMMARY:①Thisコミュニケーション
-DTSTART;TZID=Asia/Tokyo:20261102T104500
-DTEND;TZID=Asia/Tokyo:20261102T150000
-UID:db2536572fb52fa99f8d73891203172bf8d25a7ac085bde011ed12ef5aff6e62
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1151109\n\n【スタジオ名】\nスリーエススタジオ　Cst（４F
- ）\n\n【制作会社名】\n(株)ＩＮＳＰＩＯＮ　ＥＤＧＥ\n
- \n【ディレクター名】\n小泉紀介\n\n【マネージャー名】
- \n加茂下 永\n\n【担当者名】\n水口佳奈子\n\n【添付ファ
- イル】\nThisコミュニケーション_#07_キャスト表・香盤表
- _261029.pdf\nhttps://artsvision-schedule.com/fileattach/112472/This%E3%82%
- B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3
- _%2307_%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88%E8%A1%A8%E3%83%BB%E9%A6%99%E7%
- 9B%A4%E8%A1%A8_261029.pdf\n\nスリーエススタジオ・スワラプロ
- .pdf\nhttps://artsvision-schedule.com/fileattach/112472/%E3%82%B9%E3%83%AA
- %E3%83%BC%E3%82%A8%E3%82%B9%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%E3%83%BB%E
- 3%82%B9%E3%83%AF%E3%83%A9%E3%83%97%E3%83%AD.pdf\n\n【メモ】\n・お役
- お願いすることになりました...！\n\n■香盤表はメール
- でお送りしたものと同じです。\n■スリーエススタジオ
-  ／AR：Cst（4階）\n東京都新宿区西早稲田2丁目14-1 THOMA西
- 早稲田ビル\n※地図添付いたします。
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1151109
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:「原宿ヒメゴトハウス」AGF
-DTSTART;TZID=Asia/Tokyo:20261108T130000
-DTEND;TZID=Asia/Tokyo:20261108T190000
-UID:5c157b7587769fe9454fc3ca312540d763758a4152347e703684d4203ca4c31c
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1156329\n\n【スタジオ名】\nとしま区民センター\n\n【制作
- 会社名】\n(株)バンダイナムコミュージックライブ\n\n【
- マネージャー名】\n野上 尚寿\n\n【担当者名】\n松元さ
- ん\n\n【添付ファイル】\nAGF2026楽屋ご案内.pdf\nhttps://artsv
- ision-schedule.com/fileattach/103692/AGF2026%E6%A5%BD%E5%B1%8B%E3%81%94%E6
- %A1%88%E5%86%85.pdf\n\n聖地EXPOスケジュール香盤表.pdf\nhttps://
- artsvision-schedule.com/fileattach/103692/%E8%81%96%E5%9C%B0EXPO%E3%82%B9%
- E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E9%A6%99%E7%9B%A4%E8%A1%A8.pd
- f\n\n【メモ】\n■日時：11月8日(日)　13時30分～19時\n■会
- 場：としま区民センター\nhttps://maps.app.goo.gl/jitKH9RgFLKk7JQ
- B9\n\n【入りについて】\n◎13時00分に、JR「池袋」駅の「
- いけふくろう」前の階段を上がったところで、兼丸と
- 待ち合わせをお願いします。\n\n【資料URL】\nhttps://drive.
- google.com/drive/folders/1vaVf1jIOaOqVJ3kBBIJJpbagoZDwzY38?usp=sharing\n\n
- 【ステージ時間】\n11/8（日）16：10～16：50\n※池袋本店
- 前の野外ステージにて\n※ご出演…住谷さん、永塚さん
- 、義村さん、堀金さん\n\n【備考】\n・ヘアメイク付、
- 衣装自前でお願いしますがラブリーエプロンのみ着用
- をお願いします\n・ダンス動画チャレンジ撮影もあり\n
- ・オフィシャルレポート、きゃらびぃ用レポート、ア
- ニメイトタイムズ用レポート取材あり\n\n以上、何卒宜
- しくお願い致します。
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1156329
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:【テープAD】ワンルームTAさん
-DTSTART;TZID=Asia/Tokyo:20261112T163000
-DTEND;TZID=Asia/Tokyo:20261112T164000
-UID:639ef8d4a6d8e419e2c88e8bce0a940ce033b953752b693c5c63331226f37426
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1158619\n\n【スタジオ名】\n松田ビル地下スタジオ\n\n【メ
- モ】\n・アクシー制作「ワンルームTAさん」役：ソン・
- ウユン（担当：兼丸）\n※外画アニメのオーディション
- です。声や演技などは、お送りした映像の本国の声優
- さんをご参考ください！
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1158619
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:①wel&come どれみふぁ～む　ラジオ収録
-DTSTART;TZID=Asia/Tokyo:20261118T130000
-DTEND;TZID=Asia/Tokyo:20261118T150000
-UID:9dc3af62bc6b1c0f057cb40141bc100e115b6ee7985018188b94a2a086bad8a5
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1130089\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
- ンジ\n\n【制作会社名】\n(株)ノワ\n\n【マネージャー名
- 】\n小林 聡華\n\n【担当者名】\n小宮\n\n【添付ファイル
- 】\nどれみふぁ～む_構成台本_#50.pdf\nhttps://artsvision-schedu
- le.com/fileattach/110587/%E3%81%A9%E3%82%8C%E3%81%BF%E3%81%B5%E3%81%81%EF%
- BD%9E%E3%82%80_%E6%A7%8B%E6%88%90%E5%8F%B0%E6%9C%AC_%2350.pdf\n\n【メモ
- 】\n■台本は添付をご確認お願いします！\n■公式X用宣
- 伝音声・収録後写真撮影入ります。
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1130089
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:①うたの☆プリンスさまっ♪　Dolce Vita　モブ収
- 録
-DTSTART;TZID=Asia/Tokyo:20261119T150000
-DTEND;TZID=Asia/Tokyo:20261119T154500
-UID:cd59cf5a0d85da7398b0d9e99cb6810527cd3f8f5d320e1fbfd75f99b5db07e8
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1164469\n\n【スタジオ名】\nドンファン　3st（2F）\n\n【制
- 作会社名】\n(有)サウンドチーム･ドンファン\n\n【マネ
- ージャー名】\n山本 愛実\n\n【担当者名】\n松下春香\n\n
- 【添付ファイル】\nドンファン.pdf\nhttps://artsvision-schedule
- .com/fileattach/113629/%E3%83%89%E3%83%B3%E3%83%95%E3%82%A1%E3%83%B3.pdf
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1164469
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:②今日ログ
-DTSTART;TZID=Asia/Tokyo:20261119T193000
-DTEND;TZID=Asia/Tokyo:20261119T230000
-UID:cf859f101c6ab4e46aafea3df6db77f6689bd0e46a48cf079f7a2385ad4d97fc
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1166567\n\n【スタジオ名】\nマリンエンタテインメント（
- 池袋）\n\n【制作会社名】\n(株)マリン･エンタテインメ
- ント\n\n【マネージャー名】\n杉山　裕\n\n【担当者名】
- \n西川路
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1166567
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:①dominion
-DTSTART;TZID=Asia/Tokyo:20261120T130000
-DTEND;TZID=Asia/Tokyo:20261120T133000
-UID:a52680f07b2b7c29c4cd09c7a5754500bbaeae6dec4a569499fb60494b9d6d91
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1164477\n\n【スタジオ名】\nサウンドインhanare Rst\n\n【制
- 作会社名】\n株式会社東北新社\n\n【ディレクター名】\n
- 藤田昌代さま\n\n【マネージャー名】\n山村 綾香\n\n【担
- 当者名】\n中村さま\n\n【メモ】\n■ 11/20(金)　 ＠サウン
- ドインhanare　Rst ※本館ではなくhanareです\n・13:00-13:30　
- 住谷哲栄さま（モブ3キャラ）計9w\n（男性？）1か月目
- イベントストーリー_ガブリエラ編...1w\n（衛兵）1か月
- 目イベントストーリー_ガブリエラ編...7w\n（気さくな少
- 年）イベスト_オードリー編（再収録）...1w\n\n【住所】
- 〒102-0083 東京都千代田区麹町4丁目6-8 ダイニチ麹町ビル
- B1F\n有楽町線「麹町駅」より徒歩5分\n\n※11/20(金)で決定
- となりましたので、11/24・26はバラシでお願いいたしま
- す。
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1164477
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:①全力回避フラグちゃん！
-DTSTART;TZID=Asia/Tokyo:20261125T160000
-DTEND;TZID=Asia/Tokyo:20261125T173000
-UID:8f743e175884bcac558880567c0461936a3aafd91708820c4ff100f2ac98c766
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 970035\n\n【スタジオ名】\n株式会社Plott本社\n\n【制作会
- 社名】\n株式会社　Plott\n\n【マネージャー名】\n兼丸 な
- な弥\n\n【担当者名】\n矢嶋さま\n\n【メモ】\n■台本はsl
- ackよりご共有いただいております！\n\n【時間】\n前半
- ：保住さん、住谷さん、相良さん　16時〜17時半\n後半
- ：武田さん、梶川さん、岡村さん　18時〜20時半
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/970035
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:①【オーディオブック】探偵小石は戻らない
-DTSTART;TZID=Asia/Tokyo:20261127T140000
-DTEND;TZID=Asia/Tokyo:20261127T190000
-UID:eacd05c53d933a175fd833a6d055243bcc49bd86c9c5cc7c545e8eb507e459ec
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1169681\n\n【スタジオ名】\n原宿サウンドスタジオ\n\n【制
- 作会社名】\n株式会社スカーレット\n\n【マネージャー
- 名】\n堤　涼子
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1169681
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:①【オーディオブック】探偵小石は戻らない
-DTSTART;TZID=Asia/Tokyo:20261129T100000
-DTEND;TZID=Asia/Tokyo:20261129T150000
-UID:3bfdaf03cee4b0d2fa8056822873cc4aafeb7caee4863e305fb5057159d01f19
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1169682\n\n【スタジオ名】\n原宿サウンドスタジオ\n\n【制
- 作会社名】\n株式会社スカーレット\n\n【マネージャー
- 名】\n堤　涼子
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1169682
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:①【オーディオブック】探偵小石は戻らない
 DTSTART;TZID=Asia/Tokyo:20261201T130000
 DTEND;TZID=Asia/Tokyo:20261201T180000
@@ -517,5 +341,139 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  ました。12月は実施予定です！（10/21石田）
 LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1087193
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
+ 、1か月前に日程絞られます
+DTSTART;TZID=Asia/Tokyo:20270203T130000
+DTEND;TZID=Asia/Tokyo:20270203T150000
+UID:ec9a394a8f988e29b3d197068721996ea14b9ea197986d5de30d8dacb1b196ab
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1172322\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
+ ンジ\n\n【制作会社名】\n(株)ノワ\n\n【マネージャー名
+ 】\n小林 聡華\n\n【担当者名】\n小宮
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1172322
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
+ キープ、内１回予定
+DTSTART;TZID=Asia/Tokyo:20270204T160000
+DTEND;TZID=Asia/Tokyo:20270204T210000
+UID:e45b1be90aed080baa81a23fd47c9757fefd208d8f31107c5334ab597e0b4685
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1087194\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
+ ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
+ 】\n■2027年～変更になる可能性もあるので毎週抑えで
+ す\n\n⇒10月につきましては制作の見直しが入りまして
+ 、、素材が間に合わなそうなため全てバラシでお願い
+ します。\n⇒さらに11月も素材の関係で収録なしとなり
+ ました。12月は実施予定です！（10/21石田）
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1087194
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
+ 、1か月前に日程絞られます
+DTSTART;TZID=Asia/Tokyo:20270210T130000
+DTEND;TZID=Asia/Tokyo:20270210T150000
+UID:a2ccc4b2ecf41f12f14cda73341b63e43eff0e379ec8dae2f2b703fa7dbbb09c
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1172323\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
+ ンジ\n\n【制作会社名】\n(株)ノワ\n\n【マネージャー名
+ 】\n小林 聡華\n\n【担当者名】\n小宮
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1172323
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
+ キープ、内１回予定
+DTSTART;TZID=Asia/Tokyo:20270211T160000
+DTEND;TZID=Asia/Tokyo:20270211T210000
+UID:3e1bc3f4af1410528d86af7feb5bb9f1419f2371c0110bd58e84084fb26da4e8
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1087195\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
+ ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
+ 】\n■2027年～変更になる可能性もあるので毎週抑えで
+ す\n\n⇒10月につきましては制作の見直しが入りまして
+ 、、素材が間に合わなそうなため全てバラシでお願い
+ します。\n⇒さらに11月も素材の関係で収録なしとなり
+ ました。12月は実施予定です！（10/21石田）
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1087195
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
+ 、1か月前に日程絞られます
+DTSTART;TZID=Asia/Tokyo:20270217T130000
+DTEND;TZID=Asia/Tokyo:20270217T150000
+UID:f972cef6c0175e95b391cb0dabcc36836090761e2423b1d3548cbd8aea114995
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1172324\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
+ ンジ\n\n【制作会社名】\n(株)ノワ\n\n【マネージャー名
+ 】\n小林 聡華\n\n【担当者名】\n小宮
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1172324
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⑦全力回避フラグちゃん！
+DTSTART;TZID=Asia/Tokyo:20270217T160000
+DTEND;TZID=Asia/Tokyo:20270217T173000
+UID:64479a0865f922868863356cfdd8ff8eb90276d64430595ae8dfbaa49dbdda54
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1137774\n\n【制作会社名】\n株式会社　Plott\n\n【マネージ
+ ャー名】\n兼丸 なな弥\n\n【担当者名】\n及川さま\n\n【
+ メモ】\n2027年以降のスケジュールがでましたので、KEEP
+ させていただきます！\n引き続き月1での収録となりま
+ すが、どうぞよろしくお願いいたします！
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1137774
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
+ キープ、内１回予定
+DTSTART;TZID=Asia/Tokyo:20270218T160000
+DTEND;TZID=Asia/Tokyo:20270218T210000
+UID:2b46030f6612d3a2d7e0d7b746c2933f7fedfad18c5a24a730a00637324a8105
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1087196\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
+ ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
+ 】\n■2027年～変更になる可能性もあるので毎週抑えで
+ す\n\n⇒10月につきましては制作の見直しが入りまして
+ 、、素材が間に合わなそうなため全てバラシでお願い
+ します。\n⇒さらに11月も素材の関係で収録なしとなり
+ ました。12月は実施予定です！（10/21石田）
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1087196
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
+ 、1か月前に日程絞られます
+DTSTART;TZID=Asia/Tokyo:20270224T130000
+DTEND;TZID=Asia/Tokyo:20270224T150000
+UID:0d10afb6c369f6bbbcea19cb1bba2c3f6ede223feec7cabc9836a1b32c551b1b
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1172325\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
+ ンジ\n\n【制作会社名】\n(株)ノワ\n\n【マネージャー名
+ 】\n小林 聡華\n\n【担当者名】\n小宮
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1172325
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
+ キープ、内１回予定
+DTSTART;TZID=Asia/Tokyo:20270225T160000
+DTEND;TZID=Asia/Tokyo:20270225T210000
+UID:9c487fe4642882761f4d31e2b832bf1991f7faa8ba0e6c31a133b7df5b55958e
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1087197\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
+ ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
+ 】\n■2027年～変更になる可能性もあるので毎週抑えで
+ す\n\n⇒10月につきましては制作の見直しが入りまして
+ 、、素材が間に合わなそうなため全てバラシでお願い
+ します。\n⇒さらに11月も素材の関係で収録なしとなり
+ ました。12月は実施予定です！（10/21石田）
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1087197
 END:VEVENT
 END:VCALENDAR
