@@ -201,19 +201,6 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1169593
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
- 、1か月前に日程絞られます
-DTSTART;TZID=Asia/Tokyo:20261202T130000
-DTEND;TZID=Asia/Tokyo:20261202T150000
-UID:cb38f44b800df7b9bdc0e6b8544dd82ea1c28e005b9e86b8fbad1e098a421904
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1130344\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
- ンジ\n\n【制作会社名】\n(株)ノワ\n\n【マネージャー名
- 】\n小林 聡華\n\n【担当者名】\n小宮
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1130344
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:①【オーディオブック】探偵小石は戻らない
 DTSTART;TZID=Asia/Tokyo:20261203T140000
 DTEND;TZID=Asia/Tokyo:20261203T190000
@@ -246,19 +233,6 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  1170859
 LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1170859
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
- 、1か月前に日程絞られます
-DTSTART;TZID=Asia/Tokyo:20261209T130000
-DTEND;TZID=Asia/Tokyo:20261209T150000
-UID:2de186f4b4be438b0565adf42d640a49893691ade62bf5a3be1e04e2722442c5
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1130345\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
- ンジ\n\n【制作会社名】\n(株)ノワ\n\n【マネージャー名
- 】\n小林 聡華\n\n【担当者名】\n小宮
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1130345
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①【Rec】Paradox Live　※2曲同日に収録予定
@@ -296,15 +270,15 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1170860
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
- 、1か月前に日程絞られます
+SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※実施
 DTSTART;TZID=Asia/Tokyo:20261216T130000
 DTEND;TZID=Asia/Tokyo:20261216T150000
-UID:efc83ff684b81b3a31fedc50b29ef7375cf663a821f9af61b90b1736099dbaad
+UID:5fed73d03f2f8e2bd104a99b25dc44c0afac08a4bb1ec479d4842165ff895359
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  1130346\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
  ンジ\n\n【制作会社名】\n(株)ノワ\n\n【マネージャー名
- 】\n小林 聡華\n\n【担当者名】\n小宮
+ 】\n小林 聡華\n\n【担当者名】\n小宮\n\n【メモ】\n・12月
+ は12/16で実施となります！
 LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1130346
 END:VEVENT
@@ -334,19 +308,6 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  1170861
 LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1170861
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
- 、1か月前に日程絞られます
-DTSTART;TZID=Asia/Tokyo:20261223T130000
-DTEND;TZID=Asia/Tokyo:20261223T150000
-UID:d567f4f74613aab0d6ef6378a440deae131c17b759d1b7311d1bad77805373bd
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1130347\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
- ンジ\n\n【制作会社名】\n(株)ノワ\n\n【マネージャー名
- 】\n小林 聡華\n\n【担当者名】\n小宮
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1130347
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:④全力回避フラグちゃん！
@@ -404,19 +365,6 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1170862
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
- 、1か月前に日程絞られます
-DTSTART;TZID=Asia/Tokyo:20261230T130000
-DTEND;TZID=Asia/Tokyo:20261230T150000
-UID:c5f710cb689ac4991354a3aee412e73648f1442c99d449b75e9b271b3a60bc18
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1130348\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
- ンジ\n\n【制作会社名】\n(株)ノワ\n\n【マネージャー名
- 】\n小林 聡華\n\n【担当者名】\n小宮
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1130348
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
  キープ、内１回予定
 DTSTART;TZID=Asia/Tokyo:20261231T160000
@@ -442,19 +390,6 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  1170863
 LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1170863
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
- 、1か月前に日程絞られます
-DTSTART;TZID=Asia/Tokyo:20270106T130000
-DTEND;TZID=Asia/Tokyo:20270106T150000
-UID:119fbc97c5c1a1d2211e4e008a2e7ca4e047e702625ff5b198b754a1809358a6
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1130349\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
- ンジ\n\n【制作会社名】\n(株)ノワ\n\n【マネージャー名
- 】\n小林 聡華\n\n【担当者名】\n小宮
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1130349
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
@@ -484,19 +419,6 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1170864
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
- 、1か月前に日程絞られます
-DTSTART;TZID=Asia/Tokyo:20270113T130000
-DTEND;TZID=Asia/Tokyo:20270113T150000
-UID:2b6bd272f65091743e0bd25a627a5bd2b1ce2c6bd5fc8a7fbdffdaa6fec72dc1
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1130350\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
- ンジ\n\n【制作会社名】\n(株)ノワ\n\n【マネージャー名
- 】\n小林 聡華\n\n【担当者名】\n小宮
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1130350
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
  キープ、内１回予定
 DTSTART;TZID=Asia/Tokyo:20270114T160000
@@ -524,17 +446,17 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1170865
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
- 、1か月前に日程絞られます
+SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※実施
 DTSTART;TZID=Asia/Tokyo:20270120T130000
 DTEND;TZID=Asia/Tokyo:20270120T150000
-UID:d1d16f2b42b81601290192305a3891c054da552e36c955fc9ecc82af2072b97f
+UID:8cb502ad90ffe264705b02675fa930c39bc3a575b7985f26761a7b86dd060964
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1130351\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
+ 1172068\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
  ンジ\n\n【制作会社名】\n(株)ノワ\n\n【マネージャー名
- 】\n小林 聡華\n\n【担当者名】\n小宮
+ 】\n小林 聡華\n\n【担当者名】\n小宮\n\n【メモ】\n・1月
+ は1/20で実施となります！
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1130351
+URL:https://artsvision-schedule.com/schedule/detail/1172068
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⑦全力回避フラグちゃん！
@@ -576,19 +498,6 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  1170866
 LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1170866
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
- 、1か月前に日程絞られます
-DTSTART;TZID=Asia/Tokyo:20270127T130000
-DTEND;TZID=Asia/Tokyo:20270127T150000
-UID:2448e779ec9cdaf7d9c3e72be4f0f7b0a3e5a12195b04e682b8b83932a31a5b8
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1130352\n\n【スタジオ名】\n高円寺スタジオトロン　オレ
- ンジ\n\n【制作会社名】\n(株)ノワ\n\n【マネージャー名
- 】\n小林 聡華\n\n【担当者名】\n小宮
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1130352
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
