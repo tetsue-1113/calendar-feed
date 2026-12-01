@@ -109,11 +109,11 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1130346
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
- キープ、内１回予定
+SUMMARY:②原宿ヒメゴトハウス　※12月は12/17or12/24で本線
+ 予定
 DTSTART;TZID=Asia/Tokyo:20261217T160000
 DTEND;TZID=Asia/Tokyo:20261217T210000
-UID:e50f30a7cf758ea9db47350fb49f08461aa4fb7b36b5b152dabeba7eb049828b
+UID:57d47b53883185c8844a1dfd942c070188d5063ee8cff0c618617e405f334a07
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  1087187\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
  ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
@@ -149,11 +149,11 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/970036
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
- キープ、内１回予定
+SUMMARY:②原宿ヒメゴトハウス　※12月は12/17or12/24で本線
+ 予定
 DTSTART;TZID=Asia/Tokyo:20261224T160000
 DTEND;TZID=Asia/Tokyo:20261224T210000
-UID:2711c172d9618688b607181da4af3d73b388c83ccb2a6666a310b6018f948043
+UID:f3e204ec7cf2e4dcb99884aa438d2299089a91f958617e2aebad774bf2969c32
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  1087188\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
  ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
@@ -191,23 +191,6 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1170862
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
- キープ、内１回予定
-DTSTART;TZID=Asia/Tokyo:20261231T160000
-DTEND;TZID=Asia/Tokyo:20261231T210000
-UID:a381b3a2beabc9ba1f64592fac96e40f9524fb5e3973ce7f9913286675501496
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1087189\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
- ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
- 】\n■2027年～変更になる可能性もあるので毎週抑えで
- す\n\n⇒10月につきましては制作の見直しが入りまして
- 、、素材が間に合わなそうなため全てバラシでお願い
- します。\n⇒さらに11月も素材の関係で収録なしとなり
- ました。12月は実施予定です！（10/21石田）
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1087189
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:②ワンルームTAさん
 DTSTART;TZID=Asia/Tokyo:20270104T000000
 DTEND;TZID=Asia/Tokyo:20270104T235900
@@ -218,23 +201,6 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1170863
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
- キープ、内１回予定
-DTSTART;TZID=Asia/Tokyo:20270107T160000
-DTEND;TZID=Asia/Tokyo:20270107T210000
-UID:570374302840cd46c2cc72c8a2149491da552e018ff6f2722994f19550746e30
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1087190\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
- ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
- 】\n■2027年～変更になる可能性もあるので毎週抑えで
- す\n\n⇒10月につきましては制作の見直しが入りまして
- 、、素材が間に合わなそうなため全てバラシでお願い
- します。\n⇒さらに11月も素材の関係で収録なしとなり
- ました。12月は実施予定です！（10/21石田）
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1087190
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:②ワンルームTAさん
 DTSTART;TZID=Asia/Tokyo:20270111T000000
 DTEND;TZID=Asia/Tokyo:20270111T235900
@@ -243,23 +209,6 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  1170864
 LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1170864
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
- キープ、内１回予定
-DTSTART;TZID=Asia/Tokyo:20270114T160000
-DTEND;TZID=Asia/Tokyo:20270114T210000
-UID:3616129f3747c78449d27b61839d36df7905574dff76e1aeb39aa97c916ccdbc
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1087191\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
- ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
- 】\n■2027年～変更になる可能性もあるので毎週抑えで
- す\n\n⇒10月につきましては制作の見直しが入りまして
- 、、素材が間に合わなそうなため全てバラシでお願い
- します。\n⇒さらに11月も素材の関係で収録なしとなり
- ました。12月は実施予定です！（10/21石田）
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1087191
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:②ワンルームTAさん
@@ -299,13 +248,13 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1137773
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
- キープ、内１回予定
+SUMMARY:①原宿ヒメゴトハウス　※１月は1/21or1/28にて本
+ 線予定
 DTSTART;TZID=Asia/Tokyo:20270121T160000
 DTEND;TZID=Asia/Tokyo:20270121T210000
-UID:3c55dbe1a957ef227a5696d3e14e8732124112fc8cb557b7684aabd6cf832050
+UID:b24ac58a69400ffd967af758ae09d6c51519b4fda895d468e5694b8245553ba6
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1087192\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
+ 1175952\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
  ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
  】\n■2027年～変更になる可能性もあるので毎週抑えで
  す\n\n⇒10月につきましては制作の見直しが入りまして
@@ -313,7 +262,7 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  します。\n⇒さらに11月も素材の関係で収録なしとなり
  ました。12月は実施予定です！（10/21石田）
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1087192
+URL:https://artsvision-schedule.com/schedule/detail/1175952
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:②ワンルームTAさん
@@ -326,13 +275,13 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1170866
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:②原宿ヒメゴトハウス　※毎月第３、４、５木曜
- キープ、内１回予定
+SUMMARY:①原宿ヒメゴトハウス　※1月は1/21か1/28で本線予
+ 定
 DTSTART;TZID=Asia/Tokyo:20270128T160000
 DTEND;TZID=Asia/Tokyo:20270128T210000
-UID:2ce8db38d6c0657d368f0c8d33f6dbc39a171315bea63df62f6e9a82515176f6
+UID:f375af5bef2b1dbb0de74ca4be821bd330b2dded20e41a3a5d16ca5cd8cac038
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1087193\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
+ 1175953\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
  ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
  】\n■2027年～変更になる可能性もあるので毎週抑えで
  す\n\n⇒10月につきましては制作の見直しが入りまして
@@ -340,7 +289,7 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  します。\n⇒さらに11月も素材の関係で収録なしとなり
  ました。12月は実施予定です！（10/21石田）
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1087193
+URL:https://artsvision-schedule.com/schedule/detail/1175953
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
@@ -362,7 +311,7 @@ DTSTART;TZID=Asia/Tokyo:20270204T160000
 DTEND;TZID=Asia/Tokyo:20270204T210000
 UID:e45b1be90aed080baa81a23fd47c9757fefd208d8f31107c5334ab597e0b4685
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1087194\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
+ 1175954\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
  ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
  】\n■2027年～変更になる可能性もあるので毎週抑えで
  す\n\n⇒10月につきましては制作の見直しが入りまして
@@ -370,7 +319,7 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  します。\n⇒さらに11月も素材の関係で収録なしとなり
  ました。12月は実施予定です！（10/21石田）
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1087194
+URL:https://artsvision-schedule.com/schedule/detail/1175954
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
@@ -392,7 +341,7 @@ DTSTART;TZID=Asia/Tokyo:20270211T160000
 DTEND;TZID=Asia/Tokyo:20270211T210000
 UID:3e1bc3f4af1410528d86af7feb5bb9f1419f2371c0110bd58e84084fb26da4e8
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1087195\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
+ 1175955\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
  ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
  】\n■2027年～変更になる可能性もあるので毎週抑えで
  す\n\n⇒10月につきましては制作の見直しが入りまして
@@ -400,7 +349,7 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  します。\n⇒さらに11月も素材の関係で収録なしとなり
  ました。12月は実施予定です！（10/21石田）
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1087195
+URL:https://artsvision-schedule.com/schedule/detail/1175955
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
@@ -436,7 +385,7 @@ DTSTART;TZID=Asia/Tokyo:20270218T160000
 DTEND;TZID=Asia/Tokyo:20270218T210000
 UID:2b46030f6612d3a2d7e0d7b746c2933f7fedfad18c5a24a730a00637324a8105
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1087196\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
+ 1175956\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
  ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
  】\n■2027年～変更になる可能性もあるので毎週抑えで
  す\n\n⇒10月につきましては制作の見直しが入りまして
@@ -444,7 +393,7 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  します。\n⇒さらに11月も素材の関係で収録なしとなり
  ました。12月は実施予定です！（10/21石田）
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1087196
+URL:https://artsvision-schedule.com/schedule/detail/1175956
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※月1回
@@ -466,7 +415,7 @@ DTSTART;TZID=Asia/Tokyo:20270225T160000
 DTEND;TZID=Asia/Tokyo:20270225T210000
 UID:9c487fe4642882761f4d31e2b832bf1991f7faa8ba0e6c31a133b7df5b55958e
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1087197\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
+ 1175957\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
  ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
  】\n■2027年～変更になる可能性もあるので毎週抑えで
  す\n\n⇒10月につきましては制作の見直しが入りまして
@@ -474,6 +423,6 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  します。\n⇒さらに11月も素材の関係で収録なしとなり
  ました。12月は実施予定です！（10/21石田）
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1087197
+URL:https://artsvision-schedule.com/schedule/detail/1175957
 END:VEVENT
 END:VCALENDAR
