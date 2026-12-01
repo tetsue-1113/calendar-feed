@@ -17,16 +17,6 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1172584
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:②ワンルームTAさん
-DTSTART;TZID=Asia/Tokyo:20261202T000000
-DTEND;TZID=Asia/Tokyo:20261202T235900
-UID:38b3ba8e10b802dd98491eae55d5928e7d69095ea84880a5ab35fd36e9cb1dda
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1169593
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1169593
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:①【オーディオブック】探偵小石は戻らない
 DTSTART;TZID=Asia/Tokyo:20261203T140000
 DTEND;TZID=Asia/Tokyo:20261203T190000
@@ -59,6 +49,16 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  1170859
 LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1170859
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:②ワンルームTAさん
+DTSTART;TZID=Asia/Tokyo:20261209T000000
+DTEND;TZID=Asia/Tokyo:20261209T235900
+UID:492f529880faf5aa1362cac33fd60c887f4af56757ff8fdc812b5722683630aa
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1176480
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1176480
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①【Rec】Paradox Live　※2曲同日に収録予定
