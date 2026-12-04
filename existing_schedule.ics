@@ -41,26 +41,6 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1169685
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:②ワンルームTAさん
-DTSTART;TZID=Asia/Tokyo:20261207T000000
-DTEND;TZID=Asia/Tokyo:20261207T235900
-UID:8ad77a0a068d0d093a6680529adae41c1bb1aa92b85bbecf2e9cc2094a0f790f
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1170859
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1170859
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:②ワンルームTAさん
-DTSTART;TZID=Asia/Tokyo:20261209T000000
-DTEND;TZID=Asia/Tokyo:20261209T235900
-UID:492f529880faf5aa1362cac33fd60c887f4af56757ff8fdc812b5722683630aa
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1176480
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1176480
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:①【Rec】Paradox Live　※2曲同日に収録予定
 DTSTART;TZID=Asia/Tokyo:20261209T160000
 DTEND;TZID=Asia/Tokyo:20261209T210000
@@ -91,9 +71,9 @@ DTSTART;TZID=Asia/Tokyo:20261214T000000
 DTEND;TZID=Asia/Tokyo:20261214T235900
 UID:64c841ea4d1344c41ac9195ef4d40d6a7ba42ac9e0106e2b7f3b585eddac897f
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1170860
+ 1179414
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1170860
+URL:https://artsvision-schedule.com/schedule/detail/1179414
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※実施
@@ -131,9 +111,9 @@ DTSTART;TZID=Asia/Tokyo:20261221T000000
 DTEND;TZID=Asia/Tokyo:20261221T235900
 UID:6f293c70be4b4539b0915677c4971abbcaef284504ad0d7737af062fe6f1ff30
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1170861
+ 1179415
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1170861
+URL:https://artsvision-schedule.com/schedule/detail/1179415
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:④全力回避フラグちゃん！
@@ -186,9 +166,9 @@ DTSTART;TZID=Asia/Tokyo:20261228T000000
 DTEND;TZID=Asia/Tokyo:20261228T235900
 UID:a07e0dd849dfcb2c99b41dddc9af80bf306d131f576ecd6b6a6507fb7d4cbce2
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1170862
+ 1179416
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1170862
+URL:https://artsvision-schedule.com/schedule/detail/1179416
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:②ワンルームTAさん
@@ -196,9 +176,9 @@ DTSTART;TZID=Asia/Tokyo:20270104T000000
 DTEND;TZID=Asia/Tokyo:20270104T235900
 UID:1a2aa61ef2ee8f0a1389d9c2239f8a0dc4dd6e2ccb5808772cfee703c195c24c
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1170863
+ 1179417
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1170863
+URL:https://artsvision-schedule.com/schedule/detail/1179417
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:②ワンルームTAさん
@@ -206,9 +186,9 @@ DTSTART;TZID=Asia/Tokyo:20270111T000000
 DTEND;TZID=Asia/Tokyo:20270111T235900
 UID:385e95ea38db1ec71ec47bda58eba3f1dbe2c341107f6a7029d495ecd38e8ef5
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1170864
+ 1179418
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1170864
+URL:https://artsvision-schedule.com/schedule/detail/1179418
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:②ワンルームTAさん
@@ -216,9 +196,9 @@ DTSTART;TZID=Asia/Tokyo:20270118T000000
 DTEND;TZID=Asia/Tokyo:20270118T235900
 UID:d9f8ad486a4d4f0e2daa14668809d308c9ba2ad31f990485b051c13f450b69e8
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1170865
+ 1179419
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1170865
+URL:https://artsvision-schedule.com/schedule/detail/1179419
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※実施
@@ -270,9 +250,9 @@ DTSTART;TZID=Asia/Tokyo:20270125T000000
 DTEND;TZID=Asia/Tokyo:20270125T235900
 UID:642e9350b6f10f498a23f5ebff6884695115d92426ef844c0761d87ba6e9022a
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1170866
+ 1179420
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1170866
+URL:https://artsvision-schedule.com/schedule/detail/1179420
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①原宿ヒメゴトハウス　※1月は1/21か1/28で本線予
