@@ -104,19 +104,19 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1130346
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:②原宿ヒメゴトハウス　※12月は12/17or12/24で本線
- 予定
+SUMMARY:①原宿ヒメゴトハウス
 DTSTART;TZID=Asia/Tokyo:20261217T160000
 DTEND;TZID=Asia/Tokyo:20261217T210000
-UID:57d47b53883185c8844a1dfd942c070188d5063ee8cff0c618617e405f334a07
+UID:864149f162d1e9739dd2866404d1e981f118aa1911638684bef6929c926fb499
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1087187\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
- ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
- 】\n■2027年～変更になる可能性もあるので毎週抑えで
- す\n\n⇒10月につきましては制作の見直しが入りまして
- 、、素材が間に合わなそうなため全てバラシでお願い
- します。\n⇒さらに11月も素材の関係で収録なしとなり
- ました。12月は実施予定です！（10/21石田）
+ 1087187\n\n【スタジオ名】\nALLY STUDIO・改\n\n【制作会社名
+ 】\n(株)アルディ\n\n【ディレクター名】\n金子　森さま
+ \n\n【マネージャー名】\n野上 尚寿\n\n【担当者名】\n越
+ 川さま\n\n【メモ】\n■12/17にてFIXとなりましたので12/24
+ はバラシにてお願いします\n■収録内容\n・本編＃6～8\n
+ ・SNS用ショート動画＃1～16\n・リスニングパーティー用
+ ボイス\n\n■台本、香盤などは別件メールにてお送りし
+ ました！
 LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1087187
 END:VEVENT
@@ -142,23 +142,6 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  収録スケジュールが出ました！
 LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/970036
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:②原宿ヒメゴトハウス　※12月は12/17or12/24で本線
- 予定
-DTSTART;TZID=Asia/Tokyo:20261224T160000
-DTEND;TZID=Asia/Tokyo:20261224T210000
-UID:f3e204ec7cf2e4dcb99884aa438d2299089a91f958617e2aebad774bf2969c32
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1087188\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
- ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
- 】\n■2027年～変更になる可能性もあるので毎週抑えで
- す\n\n⇒10月につきましては制作の見直しが入りまして
- 、、素材が間に合わなそうなため全てバラシでお願い
- します。\n⇒さらに11月も素材の関係で収録なしとなり
- ました。12月は実施予定です！（10/21石田）
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1087188
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①Paradox Live　東武動物公園コラボ　トークイベン
