@@ -81,16 +81,6 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1158080
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:②ワンルームTAさん
-DTSTART;TZID=Asia/Tokyo:20261214T000000
-DTEND;TZID=Asia/Tokyo:20261214T235900
-UID:64c841ea4d1344c41ac9195ef4d40d6a7ba42ac9e0106e2b7f3b585eddac897f
-DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1179414
-LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1179414
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※実施
 DTSTART;TZID=Asia/Tokyo:20261216T130000
 DTEND;TZID=Asia/Tokyo:20261216T150000
@@ -126,9 +116,10 @@ DTSTART;TZID=Asia/Tokyo:20261221T000000
 DTEND;TZID=Asia/Tokyo:20261221T235900
 UID:6f293c70be4b4539b0915677c4971abbcaef284504ad0d7737af062fe6f1ff30
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1179415
+ 1187839\n\n【制作会社名】\nアクシー 株式会社\n\n【マネ
+ ージャー名】\n兼丸 なな弥
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1179415
+URL:https://artsvision-schedule.com/schedule/detail/1187839
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:④全力回避フラグちゃん！
@@ -164,9 +155,10 @@ DTSTART;TZID=Asia/Tokyo:20261228T000000
 DTEND;TZID=Asia/Tokyo:20261228T235900
 UID:a07e0dd849dfcb2c99b41dddc9af80bf306d131f576ecd6b6a6507fb7d4cbce2
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1179416
+ 1187840\n\n【制作会社名】\nアクシー 株式会社\n\n【マネ
+ ージャー名】\n兼丸 なな弥
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1179416
+URL:https://artsvision-schedule.com/schedule/detail/1187840
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:②ワンルームTAさん
@@ -174,9 +166,10 @@ DTSTART;TZID=Asia/Tokyo:20270104T000000
 DTEND;TZID=Asia/Tokyo:20270104T235900
 UID:1a2aa61ef2ee8f0a1389d9c2239f8a0dc4dd6e2ccb5808772cfee703c195c24c
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1179417
+ 1187841\n\n【制作会社名】\nアクシー 株式会社\n\n【マネ
+ ージャー名】\n兼丸 なな弥
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1179417
+URL:https://artsvision-schedule.com/schedule/detail/1187841
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:②ワンルームTAさん
@@ -184,9 +177,10 @@ DTSTART;TZID=Asia/Tokyo:20270111T000000
 DTEND;TZID=Asia/Tokyo:20270111T235900
 UID:385e95ea38db1ec71ec47bda58eba3f1dbe2c341107f6a7029d495ecd38e8ef5
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1179418
+ 1187842\n\n【制作会社名】\nアクシー 株式会社\n\n【マネ
+ ージャー名】\n兼丸 なな弥
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1179418
+URL:https://artsvision-schedule.com/schedule/detail/1187842
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:②ワンルームTAさん
@@ -194,9 +188,10 @@ DTSTART;TZID=Asia/Tokyo:20270118T000000
 DTEND;TZID=Asia/Tokyo:20270118T235900
 UID:d9f8ad486a4d4f0e2daa14668809d308c9ba2ad31f990485b051c13f450b69e8
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1179419
+ 1187843\n\n【制作会社名】\nアクシー 株式会社\n\n【マネ
+ ージャー名】\n兼丸 なな弥
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1179419
+URL:https://artsvision-schedule.com/schedule/detail/1187843
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①wel&come どれみふぁ～む　ラジオ収録　※実施
@@ -248,9 +243,10 @@ DTSTART;TZID=Asia/Tokyo:20270125T000000
 DTEND;TZID=Asia/Tokyo:20270125T235900
 UID:642e9350b6f10f498a23f5ebff6884695115d92426ef844c0761d87ba6e9022a
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1179420
+ 1187844\n\n【制作会社名】\nアクシー 株式会社\n\n【マネ
+ ージャー名】\n兼丸 なな弥
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1179420
+URL:https://artsvision-schedule.com/schedule/detail/1187844
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①原宿ヒメゴトハウス　※1月は1/21か1/28で本線予
