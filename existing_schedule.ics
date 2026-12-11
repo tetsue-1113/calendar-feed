@@ -111,6 +111,18 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1087187
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:①今日ログ　最終回
+DTSTART;TZID=Asia/Tokyo:20261218T183000
+DTEND;TZID=Asia/Tokyo:20261218T220000
+UID:6d59641c65b90a872a12f806c873865d14ced428a2bbc2a4ceb83f659b1d4569
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1188241\n\n【制作会社名】\n(株)マリン･エンタテインメ
+ ント\n\n【マネージャー名】\n杉山　裕\n\n【担当者名】
+ \n西川路
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1188241
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:②ワンルームTAさん
 DTSTART;TZID=Asia/Tokyo:20261221T000000
 DTEND;TZID=Asia/Tokyo:20261221T235900
@@ -120,6 +132,17 @@ DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  ージャー名】\n兼丸 なな弥
 LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1187839
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:①アオペラ　オーディションに向けての個別レク
+ チャー
+DTSTART;TZID=Asia/Tokyo:20261222T100000
+DTEND;TZID=Asia/Tokyo:20261222T170000
+UID:08d01b557500b9bda8b5842a05f6de7e1c0762633ed1431999a8df3eb4c239e2
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1188448\n\n【マネージャー名】\n山本 愛実
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1188448
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:④全力回避フラグちゃん！
