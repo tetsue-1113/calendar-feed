@@ -94,6 +94,17 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1130346
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:テープAD「一緒に暮らしていいですか？」
+DTSTART;TZID=Asia/Tokyo:20261217T000000
+DTEND;TZID=Asia/Tokyo:20261217T235900
+UID:f18e323038c513b56660b6a8615bee9eb2376f0ffa135adadda5f72bf41da450
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1189343\n\n【メモ】\n・ビットグルーヴ制作「一緒に暮ら
+ していいですか？」役：園田寛美（担当：山本）
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1189343
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:①原宿ヒメゴトハウス
 DTSTART;TZID=Asia/Tokyo:20261217T160000
 DTEND;TZID=Asia/Tokyo:20261217T210000
