@@ -219,6 +219,17 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1187841
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:①Airレジオーダー
+DTSTART;TZID=Asia/Tokyo:20270107T000000
+DTEND;TZID=Asia/Tokyo:20270107T235900
+UID:4dec670a701c0589cb4a56805284470c49976496c4b35f65754149cf6d0477e1
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1191587\n\n【制作会社名】\n株式会社 豪勢堂\n\n【マネー
+ ジャー名】\n茂田井 恵
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1191587
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:②ワンルームTAさん
 DTSTART;TZID=Asia/Tokyo:20270111T000000
 DTEND;TZID=Asia/Tokyo:20270111T235900
