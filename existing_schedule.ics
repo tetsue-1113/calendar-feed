@@ -107,14 +107,15 @@ URL:https://artsvision-schedule.com/schedule/detail/1130346
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:テープAD「一緒に暮らしていいですか？」
-DTSTART;TZID=Asia/Tokyo:20261217T000000
-DTEND;TZID=Asia/Tokyo:20261217T235900
-UID:f18e323038c513b56660b6a8615bee9eb2376f0ffa135adadda5f72bf41da450
+DTSTART;TZID=Asia/Tokyo:20261217T110500
+DTEND;TZID=Asia/Tokyo:20261217T112000
+UID:fe579accce870b811dc46cc3ab0f3290752d9a9eaaedb5ed8a5803571aac1641
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1189343\n\n【メモ】\n・ビットグルーヴ制作「一緒に暮ら
- していいですか？」役：園田寛美（担当：山本）
+ 1191950\n\n【スタジオ名】\n松田ビル地下スタジオ\n\n【メ
+ モ】\n・ビットグルーヴ制作「一緒に暮らしていいです
+ か？」役：園田寛美（担当：山本）
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1189343
+URL:https://artsvision-schedule.com/schedule/detail/1191950
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①※追記あり※原宿ヒメゴトハウス
