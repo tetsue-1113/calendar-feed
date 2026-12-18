@@ -177,6 +177,19 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/970036
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:①俺が100日で王になる
+DTSTART;TZID=Asia/Tokyo:20261224T100000
+DTEND;TZID=Asia/Tokyo:20261224T160000
+UID:f0f050e283c4cf513626fb167c1cba7922a325ea80e2f1f9032968588a4c275f
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1193479\n\n【制作会社名】\n株式会社東北新社\n\n【マネー
+ ジャー名】\n山村 綾香\n\n【担当者名】\n松井 惣一朗\n\n
+ 【メモ】\n外画アニメで候補キープさせていただきます
+ ！
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1193479
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:①Paradox Live　東武動物公園コラボ　トークイベン
  ト
 DTSTART;TZID=Asia/Tokyo:20261227T000000
