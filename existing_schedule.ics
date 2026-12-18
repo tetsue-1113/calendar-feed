@@ -285,19 +285,14 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1137773
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:①原宿ヒメゴトハウス　※１月は1/21or1/28にて本
- 線予定
+SUMMARY:原宿ヒメゴトハウス
 DTSTART;TZID=Asia/Tokyo:20270121T160000
 DTEND;TZID=Asia/Tokyo:20270121T210000
-UID:b24ac58a69400ffd967af758ae09d6c51519b4fda895d468e5694b8245553ba6
+UID:da9dd195b2438f6e9183d751efe60f6e8466ae887cb4042c744555c52fd8362f
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  1175952\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
  ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
- 】\n■2027年～変更になる可能性もあるので毎週抑えで
- す\n\n⇒10月につきましては制作の見直しが入りまして
- 、、素材が間に合わなそうなため全てバラシでお願い
- します。\n⇒さらに11月も素材の関係で収録なしとなり
- ました。12月は実施予定です！（10/21石田）
+ 】\n■１月は収録なしにてバラシにてお願いします
 LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1175952
 END:VEVENT
@@ -313,11 +308,10 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1187844
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:①原宿ヒメゴトハウス　※1月は1/21か1/28で本線予
- 定
+SUMMARY:原宿ヒメゴトハウス
 DTSTART;TZID=Asia/Tokyo:20270128T160000
 DTEND;TZID=Asia/Tokyo:20270128T210000
-UID:f375af5bef2b1dbb0de74ca4be821bd330b2dded20e41a3a5d16ca5cd8cac038
+UID:d23c8710c60bba0e31f7d29624c881a9f40e9a144f3a9575d26674f643272a77
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
  1175953\n\n【制作会社名】\n(株)アルディ\n\n【マネージャ
  ー名】\n野上 尚寿\n\n【担当者名】\n越川さま\n\n【メモ
