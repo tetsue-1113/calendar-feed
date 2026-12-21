@@ -155,13 +155,24 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①アオペラ　オーディションに向けての個別レク
  チャー
-DTSTART;TZID=Asia/Tokyo:20261222T100000
-DTEND;TZID=Asia/Tokyo:20261222T170000
-UID:08d01b557500b9bda8b5842a05f6de7e1c0762633ed1431999a8df3eb4c239e2
+DTSTART;TZID=Asia/Tokyo:20261222T153000
+DTEND;TZID=Asia/Tokyo:20261222T163000
+UID:193cb7d3d0dd6e3ddf19721715d823834245e757136d9f45bff266b24754bdda
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1188448\n\n【マネージャー名】\n山本 愛実
+ 1194382\n\n【スタジオ名】\nスタジオNOA　渋谷2号店\n\n【
+ 制作会社名】\n(株)Tuple\n\n【マネージャー名】\n山本 愛
+ 実\n\n【担当者名】\n大坪絢\n\n【メモ】\n＜場所＞\nスタ
+ ジオNOA 渋谷2号店\n東京都渋谷区宇田川町39−2 ビレッジ
+ 80 B1F\nhttps://www.studionoah.jp/shibuya2/accessmap/\n\n※レクチャ
+ ー実施時間は【30分間】予定となります。\n※待機室（A
+ 2スタジオ）は30分前から入室可能になっております。\n
+ お時間になりましたら、G2スタジオにてレクチャーを開
+ 始させて頂きます。\n\n＜内容＞\n課題曲の解説、実演
+ にあたってのポイント指導、個別アドバイスを行わせ
+ て頂きます。\n下記資料を事前にご確認ください。\nhttp
+ s://78.gigafile.nu/0106-k8bc5f71c71c0de27eff05b88b5e81d48
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1188448
+URL:https://artsvision-schedule.com/schedule/detail/1194382
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:④全力回避フラグちゃん！
