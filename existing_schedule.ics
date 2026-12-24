@@ -224,6 +224,18 @@ LOCATION:未指定
 URL:https://artsvision-schedule.com/schedule/detail/1195497
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:【テープAD】「キャプテン翼ファルコンズ」
+DTSTART;TZID=Asia/Tokyo:20270114T000000
+DTEND;TZID=Asia/Tokyo:20270114T235900
+UID:47e35740e2b4e8f8b4696c0a71a8a1ab30f848fb8198adffc7aded04001b1469
+DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
+ 1196724\n\n【スタジオ名】\n松田ビル地下スタジオ\n\n【メ
+ モ】\n・青二「キャプテン翼ファルコンズ」役：タレク
+ （担当：加茂下）
+LOCATION:未指定
+URL:https://artsvision-schedule.com/schedule/detail/1196724
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:②ワンルームTAさん
 DTSTART;TZID=Asia/Tokyo:20270118T000000
 DTEND;TZID=Asia/Tokyo:20270118T235900
