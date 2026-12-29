@@ -223,14 +223,14 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①【スタジオAD】ホストと社畜
 DTSTART;TZID=Asia/Tokyo:20270107T100000
-DTEND;TZID=Asia/Tokyo:20270107T150000
-UID:07e202e183b7d4f7888d614f4ddacf229a5c721bc75982422f30a27a93072ffd
+DTEND;TZID=Asia/Tokyo:20270107T160000
+UID:f0ae1dfa7dd2f0c6967605823f432165c1fff70a48447058a02efcc79e97a7b9
 DESCRIPTION:【元URL】\nhttps://artsvision-schedule.com/schedule/detail/
- 1199037\n\n【制作会社名】\n株式会社マジックカプセル\n\n
+ 1199041\n\n【制作会社名】\n株式会社マジックカプセル\n\n
  【マネージャー名】\n野上 尚寿\n\n【担当者名】\n岡庭
  さん
 LOCATION:未指定
-URL:https://artsvision-schedule.com/schedule/detail/1199037
+URL:https://artsvision-schedule.com/schedule/detail/1199041
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:①【スタジオAD】ホストと社畜
